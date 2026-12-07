@@ -25,5 +25,3 @@
   <img src="https://img.shields.io/badge/Xray--core-263238?style=for-the-badge" />
   <img src="https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white" />
 </p>
-
-Делаю все и сразу. Бывает даже успешно.
